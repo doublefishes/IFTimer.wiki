@@ -61,4 +61,4 @@ IFTimer确实是100毫秒检查一次定时事件是否已到，你可以通过�
 ```
 - (void)setActiveInterval:(NSTimeInterval)interval;
 ```
-代码已放到GitHub，[点击下载](https://github.com/doublefishes/IFTimer)。如有帮助，请多点赞。
+代码已放到GitHub，[点击下载](https://github.com/doublefishes/IFTimer/archive/master.zip)。如有帮助，请多点赞。
